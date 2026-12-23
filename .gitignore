@@ -1,0 +1,14 @@
+# Keep working files and restricted sources outside public Git.
+*.blend
+*.blend[0-9]*
+*.zip
+*.bundle
+*.gz
+.env*
+private/
+refs/
+originals/
+build/
+*.log
+Thumbs.db
+.DS_Store
