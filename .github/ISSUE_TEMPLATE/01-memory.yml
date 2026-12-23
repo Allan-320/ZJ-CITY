@@ -1,0 +1,49 @@
+name: 街坊回忆与公开线索
+description: 一段回忆、一张有权公开的图或公开原链接都可以
+title: "【线索】"
+body:
+  - type: markdown
+    attributes:
+      value: "这里是公开页面。涉及私人照片、个人资料或尚未取得许可的内容，请改在原招募帖私信说明，不要上传。"
+  - type: input
+    id: place
+    attributes:
+      label: "地名或路段"
+      description: "写一个公共地标或本地叫法，不用写住址。"
+    validations:
+      required: true
+  - type: input
+    id: year
+    attributes:
+      label: "大约哪年"
+      description: "可以写年代范围，记不准写不确定。"
+    validations:
+      required: true
+  - type: textarea
+    id: memory
+    attributes:
+      label: "你看到或记得什么"
+      description: "站在哪儿，面对什么，先经过什么，再往哪边走？请分清亲历、转述、现拍或旧照。"
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: "可选的公开出处或时间点"
+      description: "他人作品请只留原始公开链接。只供内部参考的素材不要在此提交。"
+    validations:
+      required: false
+  - type: input
+    id: credit
+    attributes:
+      label: "署名与展示意愿"
+      description: "写昵称或匿名。未经明确允许，项目不另行转载原图、不做贴图。议题本身会公开显示账号。"
+    validations:
+      required: false
+  - type: checkboxes
+    id: sharing
+    attributes:
+      label: 公开前确认
+      options:
+        - label: "我知道本议题公开可见，内容有权公开，已去除隐私和照片定位。"
+          required: true

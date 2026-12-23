@@ -1,0 +1,35 @@
+name: 纠错与任务认领
+description: 指出位置问题，或认领建模、整理和资料核对任务
+title: "【共创】"
+body:
+  - type: markdown
+    attributes:
+      value: "这里是公开页面。涉及私人照片、个人资料或尚未取得许可的内容，请改在原招募帖私信说明，不要上传。"
+  - type: input
+    id: area
+    attributes:
+      label: "分区或地名"
+      description: "如 XS001-A、菉塘市场，或你想补充的其他地点。"
+    validations:
+      required: true
+  - type: textarea
+    id: work
+    attributes:
+      label: "你想纠正或认领什么"
+      description: "说明版本、观察方向和问题。认领时说说准备交一张图、一个模型分组还是一段走法。"
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: "年代与依据"
+      description: "亲历、推测或公开出处请分开。若缺资料也可以说还需要什么。"
+    validations:
+      required: false
+  - type: checkboxes
+    id: sharing
+    attributes:
+      label: 公开前确认
+      options:
+        - label: "我知道本议题公开可见，内容有权公开，已去除隐私和照片定位。"
+          required: true
